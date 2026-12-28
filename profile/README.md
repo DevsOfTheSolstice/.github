@@ -3,6 +3,8 @@
 Community projects from Devs of the Solstice — course work and shared code
 from developers in Venezuela.
 
+Coursework from the Universidad Rafael Urdaneta (URU), Maracaibo, Venezuela.
+
 - **[uru-databases-1-rush-cargo](https://github.com/DevsOfTheSolstice/uru-databases-1-rush-cargo)** — Shipping service project from the Databases 1 college course. Kept as a historical record: it has some bugs, bad practices and is unstable.
 
 ## In memory of kaucrow
